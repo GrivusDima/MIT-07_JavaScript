@@ -60,8 +60,14 @@ input:focus-visible, button:focus-visible{
     outline: 2px solid #c4b5fd;
     outline-offset: 2px;
 }
+input:not([type='checkbox']).invalid{
+    border-color: #f43f5e;
+}
 input:not([type='checkbox']).valid{
     border-color: #4ade80;
+}
+input[type='checkbox']{
+    accent-color: #7c6ae6;
 }
 input[type='checkbox'].invalid{
     outline: 2px solid #fb7185;
@@ -111,8 +117,24 @@ input[type='checkbox'].invalid{
     gap: 10px;
 }
 .submit{
-
+    width: 100%;
+    padding: 15px;
+    border: 0;
+    border-radius: 10px;
+    background: #6451dc;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
 }
 .submit:hover{
-
+    background: #7e6ce8;
+}
+#result{
+    color: #6ee7b7;
+    font-size: 14px;
+    margin: 12px 0;
+}
+#result:empty{
+    display: none;
 }
