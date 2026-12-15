@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All of KPI SMP - Реєстрація</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+
+<body>
+    <main class="card">
+        <p class="brand">ALL OF KPI SMP</p>
+        <h1>Заявка на сервер</h1>
+        <p class="subtitle">Офіційний Minecraft сервер ліцею KPI із фірменним модпаком! Будуй механізми, фабрики, машини
+            (не спонсоровано ММІ) та піднімай у небо власні
+            дирижаблі. Вирушай у неймовірні пригоди та перемагай босів разом з іншіми учнями ліцею або ж друзями яких ви
+            запросите пограти!</p>
+        <ul class="features">
+            <li>⚙️ Create Aeronautics</li>
+            <li>🗺️ Адвентюри</li>
+            <li>💀 Боси</li>
+        </ul>
+        <form id="register-form" novalidate>
+            <div class="field">
+                <label for="username">Ім'я користувача</label>
+                <input id="username" type="text" placeholder="Нік, з яким ви граєте в Minecraft">
+                <small id="username-error" class="error"></small>
+            </div>
+            <div class="field">
+                <label for="email">Електронна пошта</label>
+                <input id="email" type="email" placeholder="name@example.com">
+                <small id="email-error" class="error"></small>
+            </div>
+            <div class="field">
+                <label for="airship">Клас в якому ви навчаєтесь, або ваша посада, або просто тег</label>
+                <input id="airship" type="text" placeholder="Наприклад, МІТ-07 або Вчитель Інформатики, або ММІ-шник">
+                <small id="airship-error" class="error"></small>
+            </div>
+            <div class="field">
+                <label for="code">Код заявки</label>
+                <input id="code" type="text" maxlength="4" placeholder="4 символи">
+                <small class="hint">Приклад коду: AK03 (ініціали AK + ваш день народження)</small>
+                <small id="code-error" class="error"></small>
+            </div>
+            <div class="field">
+                <label class="terms"><input id="terms" type="checkbox"> Погоджуюся з правилами сервера</label>
+                <small id="terms-error" class="error"></small>
+            </div>
+            <button class="submit" type="submit">Піднятися на борт</button>
+        </form>
+        <p id="result"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
