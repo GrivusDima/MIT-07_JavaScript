@@ -109,6 +109,13 @@ input[type='checkbox'].invalid{
     align-items: center;
     gap: 10px;
 }
+.terms a{
+    color: #e0b95b;
+    text-decoration: underline;
+}
+.terms a:hover{
+    color: #ffd77a;
+}
 .submit{
     width: 100%;
     padding: 15px;
